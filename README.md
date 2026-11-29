@@ -30,7 +30,7 @@ nixpkgs closure into your own flake.
 <details>
   <summary><strong>artcraft.cadcraft</strong> - Open-source computer-aided design and drafting: draft, dimension and plot 2D</summary>
 
-  - **Version**: 0.20.1
+  - **Version**: 0.21.0
   - **Homepage**: https://getartcraft.com/apps/cadcraft
   - **License**: MIT, Apache-2.0
   - **Supported Systems**: x86_64-linux, aarch64-linux
@@ -39,7 +39,7 @@ nixpkgs closure into your own flake.
 <details>
   <summary><strong>artcraft.deckcraft</strong> - Open-source, native presentation app that works the way PowerPoint users</summary>
 
-  - **Version**: 0.19.1
+  - **Version**: 0.20.0
   - **Homepage**: https://getartcraft.com/apps/deckcraft
   - **License**: MIT, Apache-2.0
   - **Supported Systems**: x86_64-linux, aarch64-linux
@@ -48,7 +48,7 @@ nixpkgs closure into your own flake.
 <details>
   <summary><strong>artcraft.designcraft</strong> - Open-source, native page layout and publishing that works the way InDesign users expect</summary>
 
-  - **Version**: 0.21.1
+  - **Version**: 0.22.0
   - **Homepage**: https://getartcraft.com/apps/designcraft
   - **License**: MIT, Apache-2.0
   - **Supported Systems**: x86_64-linux, aarch64-linux
@@ -57,7 +57,7 @@ nixpkgs closure into your own flake.
 <details>
   <summary><strong>artcraft.effectcraft</strong> - Open-source motion graphics and visual effects compositor</summary>
 
-  - **Version**: 0.25.1
+  - **Version**: 0.26.0
   - **Homepage**: https://getartcraft.com/apps/effectcraft
   - **License**: MIT, Apache-2.0
   - **Supported Systems**: x86_64-linux, aarch64-linux
@@ -75,7 +75,7 @@ nixpkgs closure into your own flake.
 <details>
   <summary><strong>artcraft.filmcraft</strong> - Open-source, native video editor: edit video, color and sound</summary>
 
-  - **Version**: 0.20.1
+  - **Version**: 0.21.0
   - **Homepage**: https://getartcraft.com/apps/filmcraft
   - **License**: MIT, Apache-2.0
   - **Supported Systems**: x86_64-linux, aarch64-linux
@@ -84,7 +84,7 @@ nixpkgs closure into your own flake.
 <details>
   <summary><strong>artcraft.gridcraft</strong> - Open-source, native spreadsheet that works the way Excel users expect</summary>
 
-  - **Version**: 0.19.1
+  - **Version**: 0.20.0
   - **Homepage**: https://getartcraft.com/apps/gridcraft
   - **License**: MIT, Apache-2.0
   - **Supported Systems**: x86_64-linux, aarch64-linux
@@ -93,7 +93,7 @@ nixpkgs closure into your own flake.
 <details>
   <summary><strong>artcraft.lightcraft</strong> - Open-source, native photo library and raw developer that works the way</summary>
 
-  - **Version**: 0.21.1
+  - **Version**: 0.22.0
   - **Homepage**: https://getartcraft.com/apps/lightcraft
   - **License**: MIT, Apache-2.0
   - **Supported Systems**: x86_64-linux, aarch64-linux
@@ -120,7 +120,7 @@ nixpkgs closure into your own flake.
 <details>
   <summary><strong>artcraft.soundcraft</strong> - Open-source, native digital audio workstation</summary>
 
-  - **Version**: 0.20.1
+  - **Version**: 0.21.0
   - **Homepage**: https://getartcraft.com/apps/soundcraft
   - **License**: MIT, Apache-2.0
   - **Supported Systems**: x86_64-linux, aarch64-linux
@@ -182,7 +182,7 @@ nixpkgs closure into your own flake.
 <details>
   <summary><strong>virtualisation.droidloom</strong> - Android applications in native Wayland windows</summary>
 
-  - **Version**: 0.1.0-52
+  - **Version**: 0.1.0-54
   - **Homepage**: https://github.com/denialwm/droidloom
   - **License**: GPL-3.0-or-later
   - **Supported Systems**: x86_64-linux

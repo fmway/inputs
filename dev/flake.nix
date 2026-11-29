@@ -28,37 +28,37 @@
     fix.url = "github:psyclyx/fix";
     fix.flake = false;
     noctalia-shell.url = "github:noctalia-dev/noctalia/a5444b9a2c2bc7c1aed5c59298a268e45de14055";
-    umbriel.url = "github:noctalia-dev/umbriel/9300aa9d844087253e18c41ccbd883fc3d6ae61f";
+    umbriel.url = "github:noctalia-dev/umbriel/465510cce6342acb3825796da7b26d3a4650ccb0";
     evix.url = "github:manic-systems/evix/v3.0.2";
     evix.inputs.nixpkgs.follows = "nixpkgs";
-    denial.url = "github:denialwm/denial/9bb2c22a5a191f8c90f47fd4d7907c0f425a6ebf";
+    denial.url = "github:denialwm/denial/10b306cf6445e7acaefb11787356a3761db78fae";
     droidloom.url = "github:denialwm/droidloom";
     droidloom.flake = false;
     nectarlink.url = "github:thtbee/nectarlink";
     nectarlink.inputs.nixpkgs.follows = "nixpkgs";
 
     # artcraft
-    cadcraft.url = "github:storytold/cadcraft/v0.20.1";
+    cadcraft.url = "github:storytold/cadcraft/v0.21.0";
     cadcraft.flake = false;
-    deckcraft.url = "github:storytold/deckcraft/v0.19.1";
+    deckcraft.url = "github:storytold/deckcraft/v0.20.0";
     deckcraft.flake = false;
-    designcraft.url = "github:storytold/designcraft/v0.21.1";
+    designcraft.url = "github:storytold/designcraft/v0.22.0";
     designcraft.flake = false;
-    effectcraft.url = "github:storytold/effectcraft/v0.25.1";
+    effectcraft.url = "github:storytold/effectcraft/v0.26.0";
     effectcraft.flake = false;
     figcraft.url = "github:storytold/figcraft/v0.18.1";
     figcraft.flake = false;
-    filmcraft.url = "github:storytold/filmcraft/v0.20.1";
+    filmcraft.url = "github:storytold/filmcraft/v0.21.0";
     filmcraft.flake = false;
-    gridcraft.url = "github:storytold/gridcraft/v0.19.1";
+    gridcraft.url = "github:storytold/gridcraft/v0.20.0";
     gridcraft.flake = false;
-    lightcraft.url = "github:storytold/lightcraft/v0.21.1";
+    lightcraft.url = "github:storytold/lightcraft/v0.22.0";
     lightcraft.flake = false;
     pdfcraft.url = "github:storytold/pdfcraft/v0.22.0";
     pdfcraft.flake = false;
     photocraft.url = "github:storytold/photocraft/v0.23.1";
     photocraft.flake = false;
-    soundcraft.url = "github:storytold/soundcraft/v0.20.1";
+    soundcraft.url = "github:storytold/soundcraft/v0.21.0";
     soundcraft.flake = false;
     vectorcraft.url = "github:storytold/vectorcraft/v0.24.1";
     vectorcraft.flake = false;
@@ -184,9 +184,10 @@
 
           filmcraft = system: { inputName, ... }:
             (mkArtcraft (craneLibFor system) system { inherit inputName; }).overrideAttrs (o: {
-              patches = o.patches or [] ++ [
-                ./patches/no-ensure-desktop-filmcraft.patch
-              ];
+              postPatch = ''
+                substituteInPlace "apps/filmcraft/src/main.rs" \
+                  --replace-warn "dev_icon::ensure_dev_desktop_entry();" "();"
+              '';
               runtimeDependencies = [
                 (pkgsFor system).libva
               ];

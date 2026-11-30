@@ -19,10 +19,6 @@
     chaotic.url = "github:chaotic-cx/nyx";
     lanzaboote.url = "github:nix-community/lanzaboote/v1.2.0";
     direnv-instant.url = "github:Mic92/direnv-instant/1.3.0";
-    maki.url = "github:tontinton/maki/v0.7.4";
-    maki.inputs.nixpkgs.follows = "nixpkgs";
-    maki.inputs.crane.follows = "crane";
-    maki.inputs.rust-overlay.follows = "rust-overlay";
     daeuniverse.url = "github:daeuniverse/flake.nix";
     iets.url = "github:numtide/iets";
     fix.url = "github:psyclyx/fix";
@@ -85,11 +81,6 @@
           })) orig.packages;
         };
 
-        maki = { orig, ... }:
-        {
-          packages = builtins.mapAttrs (system: pkgs: { maki = pkgs.default; }) orig.packages;
-        };
-
         fix = { orig, ... }:
         {
           packages = lib.genAttrs collectionsByInput.fix.systems (system: {
@@ -123,44 +114,15 @@
         };
       };
 
-      builders = let
-        parseYaml = file:
-          lib.yaml.parse {} (builtins.readFile file);
-      in {
+      builders = {
         # default builder, only reroute to the regular packages
         __functor = _: system: { inputName, ... }:
           removeAttrs patchedInput.${inputName}.packages.${system} [ "default" ];
 
-        virtualisation.droidloom = system: { inputName, ... }:
-          (pkgsFor system).callPackage ./builder/droidloom.nix {
-            inherit inputName;
-            craneLib = craneLibFor system;
-            source = inputs.droidloom;
-          };
+        virtualisation.droidloom = callPackageFor' ./builder/droidloom.nix;
 
-        artcraft = let
-          mkArtcraft = craneLib: system: { inputName, ... }:
-            (pkgsFor system).callPackage ./builder/artcraft.nix {
-              inherit craneLib parseYaml;
-              name = inputName;
-              # temp fix: pin some deps until they update it
-              source = let
-                src = inputs.${inputName};
-                patched = (pkgsFor system).runCommand "${inputName}-patched-source" {} ''
-                  cp -r ${src} $out
-                  chmod -R +w $out
-                  find "$out" -type f \( -name Cargo.toml -o -name Cargo.lock \) -print0 |
-                    while IFS= read -r -d "" f; do
-                      substituteInPlace "$f" \
-                        --replace-warn "${patches.craft-libs.old}" "${patches.craft-libs.new}" \
-                        --replace-warn "${patches.egui-git.old}" "${patches.egui-git.new}"
-                    done
-                '';
-              in patched // { inherit (src) lastModifiedDate; };
-            };
-        in {
-          __functor = _: system:
-            mkArtcraft (craneLibFor system) system;
+        artcraft = {
+          __functor = _: callPackageFor' ./builder/artcraft.nix;
 
           pdfcraft = system: { inputName, ... }: let
             pkgs = pkgsFor system;
@@ -169,7 +131,7 @@
                 (inputs.crane.mkLib pkgs).overrideToolchain (p:
                   (rust-overlay.lib.mkRustBin {} p).fromRustupToolchain { channel = "stable"; })
               else craneLibFor system;
-            self = mkArtcraft craneLib system { inherit inputName; };
+            self = builders.artcraft system { inherit inputName craneLib; };
           in self.overrideAttrs (old: let
               attributions = fromTOML (builtins.readFile "${old.src}/ATTRIBUTION.toml");
             in {
@@ -183,7 +145,7 @@
             });
 
           filmcraft = system: { inputName, ... }:
-            (mkArtcraft (craneLibFor system) system { inherit inputName; }).overrideAttrs (o: {
+            (builders.artcraft system { inherit inputName; }).overrideAttrs (o: {
               postPatch = ''
                 substituteInPlace "apps/filmcraft/src/main.rs" \
                   --replace-warn "dev_icon::ensure_dev_desktop_entry();" "();"
@@ -199,11 +161,6 @@
         "aarch64-linux"
         "aarch64-darwin"
       ];
-
-      patches = {
-        craft-libs = { old = "92d392cff132eaf53e13afff77f38b5c11b73aa0"; new = "1a11a4897865f7410c40d25ca6e452ce399a1a2c"; };
-        egui-git   = { old = "6d518fc799681571963842f95b55a6b68431b15a"; new = "310f43c5c003eee784b8a302a0c70c2985c04bfb"; };
-      };
 
       # { <namespace> = unique <systems>; }
       namespaces = lib.select "(**(namespace)).*.**1.systems.**" collections;
@@ -253,6 +210,17 @@
         nixpkgs.legacyPackages.${system};
       craneLibFor = system:
         inputs.crane.mkLib (pkgsFor system);
+      callPackageFor = system: p: { inputName, ... } @ args:
+        (pkgsFor system).callPackage p ({
+          inherit parseYaml;
+          name = args.name or inputName;
+          craneLib = craneLibFor system;
+          source = inputs.${inputName};
+        } // args);
+      callPackageFor' =
+        lib.flip callPackageFor;
+      parseYaml = file:
+          lib.yaml.parse {} (builtins.readFile file);
     in {
       inherit collections namespaces;
       inputs =

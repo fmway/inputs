@@ -158,14 +158,6 @@
     "build_group": "single",
     "tags": true
   },
-  "maki": {
-    "inputName": "maki",
-    "namespace": "agents",
-    "repo": "https://github.com/tontinton/maki",
-    "systems": [ "aarch64-linux", "x86_64-linux" ],
-    "tags": true,
-    "build": true
-  },
   "daeuniverse": {
     "inputName": "daeuniverse",
     "repo": "https://github.com/daeuniverse/flake.nix",

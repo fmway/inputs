@@ -150,6 +150,7 @@ jobs:
         fetch-depth: 0
 
     - uses: wimpysworld/nothing-but-nix@main
+      continue-on-error: true
       with:
         hatchet-protocol: ${{ matrix.system == 'aarch64-darwin' && 'cleave' || 'rampage' }}
         root-safe-haven: '3072'

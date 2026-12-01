@@ -48,7 +48,7 @@ jobs:
         echo "inputs=$inputs" >> "$GITHUB_OUTPUT"
 
     - name: Install Nix
-      uses: cachix/install-nix-action@v31
+      uses: cachix/install-nix-action@v32
       with:
         github_access_token: ${{ secrets.GITHUB_TOKEN }}
         extra_nix_config: ${{ needs.init.outputs.nix-config }}
@@ -157,7 +157,7 @@ jobs:
         mnt-safe-haven: '2048'
 
     - name: Install Nix
-      uses: cachix/install-nix-action@v31
+      uses: cachix/install-nix-action@v32
       with:
         github_access_token: ${{ secrets.GITHUB_TOKEN }}
         extra_nix_config: ${{ needs.init.outputs.nix-config }}
@@ -210,7 +210,7 @@ jobs:
         fetch-depth: 0
 
     - name: Install Nix
-      uses: cachix/install-nix-action@v31
+      uses: cachix/install-nix-action@v32
       with:
         github_access_token: ${{ secrets.GITHUB_TOKEN }}
         extra_nix_config: ${{ needs.init.outputs.nix-config }}

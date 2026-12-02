@@ -10,7 +10,6 @@ nixpkgs closure into your own flake.
 - [StarryReverie/selector4nix](https://github.com/StarryReverie/selector4nix) (alias: selector4nix)
 - [chaotic-cx/nyx](https://github.com/chaotic-cx/nyx) (alias: chaotic)
 - [daeuniverse](https://github.com/daeuniverse/flake.nix)
-- [denialwm/denial](https://github.com/denialwm/denial) (alias: denial)
 - [manic-systems/evix](https://github.com/manic-systems/evix) (alias: evix)
 - [nix-community/lanzaboote](https://github.com/nix-community/lanzaboote) (alias: lanzaboote)
 - [numtide/iets](https://github.com/numtide/iets) (alias: iets)
@@ -20,13 +19,6 @@ nixpkgs closure into your own flake.
 
 <!--{% markdowns.custom-namespace-section %}-->
 ### Custom namespaces
-<details>
-  <summary><strong>agents.maki</strong></summary>
-
-  - **Version**: 0.7.4
-  - **Supported Systems**: x86_64-linux, aarch64-linux
-  - **Usage**: `nix shell github:fmway/inputs#agents.maki.out -c [...]`
-</details>
 <details>
   <summary><strong>artcraft.cadcraft</strong> - Open-source computer-aided design and drafting: draft, dimension and plot 2D</summary>
 
@@ -66,7 +58,7 @@ nixpkgs closure into your own flake.
 <details>
   <summary><strong>artcraft.figcraft</strong> - Open-source, native interface design and prototyping tool</summary>
 
-  - **Version**: 0.18.1
+  - **Version**: 0.19.0
   - **Homepage**: https://getartcraft.com/apps/figcraft
   - **License**: MIT, Apache-2.0
   - **Supported Systems**: x86_64-linux, aarch64-linux
@@ -102,7 +94,7 @@ nixpkgs closure into your own flake.
 <details>
   <summary><strong>artcraft.pdfcraft</strong> - Open-source, native PDF workbench: read, comment, fill and sign forms,</summary>
 
-  - **Version**: 0.22.0
+  - **Version**: 0.23.2
   - **Homepage**: https://getartcraft.com/apps/pdfcraft
   - **License**: MIT, Apache-2.0
   - **Supported Systems**: x86_64-linux, aarch64-linux
@@ -129,7 +121,7 @@ nixpkgs closure into your own flake.
 <details>
   <summary><strong>artcraft.vectorcraft</strong> - Open-source, native vector illustration app</summary>
 
-  - **Version**: 0.24.1
+  - **Version**: 0.25.1
   - **Homepage**: https://getartcraft.com/apps/vectorcraft
   - **License**: MIT, Apache-2.0
   - **Supported Systems**: x86_64-linux, aarch64-linux
@@ -173,7 +165,7 @@ nixpkgs closure into your own flake.
 <details>
   <summary><strong>tools.nectarlink</strong> - Your Android phone and your PC, working as one</summary>
 
-  - **Version**: 0.1.5
+  - **Version**: 0.1.6
   - **Homepage**: https://github.com/thtbee/nectarlink
   - **License**: GPL-3.0-or-later
   - **Supported Systems**: x86_64-linux
@@ -182,7 +174,7 @@ nixpkgs closure into your own flake.
 <details>
   <summary><strong>virtualisation.droidloom</strong> - Android applications in native Wayland windows</summary>
 
-  - **Version**: 0.1.0-54
+  - **Version**: 0.1.0-56
   - **Homepage**: https://github.com/denialwm/droidloom
   - **License**: GPL-3.0-or-later
   - **Supported Systems**: x86_64-linux

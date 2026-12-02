@@ -24,7 +24,7 @@
     fix.url = "github:psyclyx/fix";
     fix.flake = false;
     noctalia-shell.url = "github:noctalia-dev/noctalia/a5444b9a2c2bc7c1aed5c59298a268e45de14055";
-    umbriel.url = "github:noctalia-dev/umbriel/465510cce6342acb3825796da7b26d3a4650ccb0";
+    umbriel.url = "github:noctalia-dev/umbriel/a01c6b6d0366aa7de3b0ad50076e81e56b34ee40";
     evix.url = "github:manic-systems/evix/v3.0.2";
     evix.inputs.nixpkgs.follows = "nixpkgs";
     droidloom.url = "github:denialwm/droidloom";
@@ -41,7 +41,7 @@
     designcraft.flake = false;
     effectcraft.url = "github:storytold/effectcraft/v0.26.0";
     effectcraft.flake = false;
-    figcraft.url = "github:storytold/figcraft/v0.18.1";
+    figcraft.url = "github:storytold/figcraft/v0.19.0";
     figcraft.flake = false;
     filmcraft.url = "github:storytold/filmcraft/v0.21.0";
     filmcraft.flake = false;
@@ -49,13 +49,13 @@
     gridcraft.flake = false;
     lightcraft.url = "github:storytold/lightcraft/v0.22.0";
     lightcraft.flake = false;
-    pdfcraft.url = "github:storytold/pdfcraft/v0.22.0";
+    pdfcraft.url = "github:storytold/pdfcraft/v0.23.2";
     pdfcraft.flake = false;
     photocraft.url = "github:storytold/photocraft/v0.23.1";
     photocraft.flake = false;
     soundcraft.url = "github:storytold/soundcraft/v0.21.0";
     soundcraft.flake = false;
-    vectorcraft.url = "github:storytold/vectorcraft/v0.24.1";
+    vectorcraft.url = "github:storytold/vectorcraft/v0.25.1";
     vectorcraft.flake = false;
     wordcraft.url = "github:storytold/wordcraft/v0.19.1";
     wordcraft.flake = false;

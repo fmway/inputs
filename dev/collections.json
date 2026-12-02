@@ -145,7 +145,7 @@
   "vectorcraft": {
     "inputName": "vectorcraft",
     "repo": "https://github.com/storytold/vectorcraft",
-    "systems": [ "aarch64-linux", "x86_64-linux" ],
+    "systems": [ "x86_64-linux" ],
     "namespace": "artcraft",
     "build_group": "single",
     "tags": true

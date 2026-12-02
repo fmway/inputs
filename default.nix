@@ -12,22 +12,6 @@ let
       overlays.default = _: super:
         flake.packages.${super.stdenv.hostPlatform.system};
     };
-    "denialwm/denial" = flake: rec {
-      overlays.default = self: super: let p = flake.packages.${super.stdenv.hostPlatform.system}; in {
-        denialFlutter = p.denial-flutter;
-        denialFlutterSource = self.callPackage "${flake}/nix/flutter-engine.nix" { buildEngineFromSource = true; };
-        denial = p.denial;
-        denialPluginManager = p.denial-plugin-manager;
-      };
-
-      nixosModules.denial =
-        { config, lib, ... }:
-        {
-          imports = [ "${flake}/nix/module.nix" ];
-          nixpkgs.overlays = lib.mkIf config.programs.denial.enable [ overlays.default ];
-        };
-      nixosModules.default = nixosModules.denial;
-    };
     "manic-systems/evix" = flake: rec {
       nixosModules.evix = import "${flake}/nix/module.nix" flake;
       nixosModules.default = nixosModules.evix;

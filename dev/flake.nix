@@ -27,7 +27,6 @@
     umbriel.url = "github:noctalia-dev/umbriel/465510cce6342acb3825796da7b26d3a4650ccb0";
     evix.url = "github:manic-systems/evix/v3.0.2";
     evix.inputs.nixpkgs.follows = "nixpkgs";
-    denial.url = "github:denialwm/denial/10b306cf6445e7acaefb11787356a3761db78fae";
     droidloom.url = "github:denialwm/droidloom";
     droidloom.flake = false;
     nectarlink.url = "github:thtbee/nectarlink";

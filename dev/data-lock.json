@@ -1,5 +1,5 @@
 {
-  "tag": "data-20261202",
+  "tag": "data-20261203",
   "sha256": {
     "llm-agents-aarch64-darwin": "sha256-aZ8fUV9Oypth0RsCMupzCX3Hf6O2d0blHWq/4Hi6DWc=",
     "llm-agents-aarch64-linux": "sha256-FRISsep9MXWJzRSerHcunr4Jt+RtTNV0inzhaAnJ/0E=",
@@ -25,9 +25,9 @@
     "evix-x86_64-linux": "sha256-sH56uGnMWBstPy7JVN8+Hxm4aYQLczTjfb04u4jPopY=",
     "artcraft-aarch64-linux": "sha256-pZDFp9D3l1pYCcEIkpti8/KsaV+woXXK7qrZ2qtKi8c=",
     "artcraft-x86_64-linux": "sha256-+hBByrnjkOqOatDh7bEhDINpSxliIZUNIsrdkYEBl4Q=",
-    "noctalia-aarch64-linux": "sha256-HORoqDdfhnRjhUE+BIyWovutzBBYpdKmJM7osi2CUUE=",
-    "noctalia-x86_64-linux": "sha256-Rj39lRiw352N3uCoyeMrI170kPEOMk64Jpy+kkWBpYs=",
-    "tools-x86_64-linux": "sha256-LSXCn1bEzKfvrWk3U2n+EooYFPQXZ8TLdwWSbWGGytY=",
+    "noctalia-aarch64-linux": "sha256-fXE5LxEE+vNLVOvk7Pa52JUQENlwZrKgh8MymicqINI=",
+    "noctalia-x86_64-linux": "sha256-ttfk8oj1Tw62wzcnYGY4xCKT0WRW1SN3OekT2gESevI=",
+    "tools-x86_64-linux": "sha256-pXQBiBOQXdHX39rKrthGrmgizSXed+evqsbC6wV9UNQ=",
     "virtualisation-x86_64-linux": "sha256-EmhFwQiDNtWStWLyPfCPWnQAALiIMhHsXURkUzFunv4="
   }
 }

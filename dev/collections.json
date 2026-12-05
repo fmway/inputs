@@ -142,22 +142,6 @@
     "build_group": "single",
     "tags": true
   },
-  "vectorcraft": {
-    "inputName": "vectorcraft",
-    "repo": "https://github.com/storytold/vectorcraft",
-    "systems": [ "x86_64-linux" ],
-    "namespace": "artcraft",
-    "build_group": "single",
-    "tags": true
-  },
-  "wordcraft": {
-    "inputName": "wordcraft",
-    "repo": "https://github.com/storytold/wordcraft",
-    "systems": [ "aarch64-linux", "x86_64-linux" ],
-    "namespace": "artcraft",
-    "build_group": "single",
-    "tags": true
-  },
   "daeuniverse": {
     "inputName": "daeuniverse",
     "repo": "https://github.com/daeuniverse/flake.nix",
@@ -224,12 +208,5 @@
     "systems": [ "x86_64-linux" ],
     "build": [ "droidloom" ],
     "build_group": "single"
-  },
-  "nectarlink": {
-    "inputName": "nectarlink",
-    "repo": "https://github.comm/thtbee/nectarlink",
-    "namespace": "tools",
-    "build": true,
-    "systems": [ "x86_64-linux" ]
   }
 }

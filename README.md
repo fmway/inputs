@@ -119,24 +119,6 @@ nixpkgs closure into your own flake.
   - **Usage**: `nix shell github:fmway/inputs#artcraft.soundcraft.out -c [...]`
 </details>
 <details>
-  <summary><strong>artcraft.vectorcraft</strong> - Open-source, native vector illustration app</summary>
-
-  - **Version**: 0.25.1
-  - **Homepage**: https://getartcraft.com/apps/vectorcraft
-  - **License**: MIT, Apache-2.0
-  - **Supported Systems**: x86_64-linux, aarch64-linux
-  - **Usage**: `nix shell github:fmway/inputs#artcraft.vectorcraft.out -c [...]`
-</details>
-<details>
-  <summary><strong>artcraft.wordcraft</strong> - Open-source, native word processor that works the way Word users expect</summary>
-
-  - **Version**: 0.19.1
-  - **Homepage**: https://getartcraft.com/apps/wordcraft
-  - **License**: MIT, Apache-2.0
-  - **Supported Systems**: x86_64-linux, aarch64-linux
-  - **Usage**: `nix shell github:fmway/inputs#artcraft.wordcraft.out -c [...]`
-</details>
-<details>
   <summary><strong>noctalia.shell</strong> - A sleek, customizable desktop shell crafted for Wayland</summary>
 
   - **Version**: 5.6.0
@@ -163,18 +145,9 @@ nixpkgs closure into your own flake.
   - **Usage**: `nix shell github:fmway/inputs#noctalia.xdg-desktop-portal-umbriel.out -c [...]`
 </details>
 <details>
-  <summary><strong>tools.nectarlink</strong> - Your Android phone and your PC, working as one</summary>
-
-  - **Version**: 0.1.6
-  - **Homepage**: https://github.com/thtbee/nectarlink
-  - **License**: GPL-3.0-or-later
-  - **Supported Systems**: x86_64-linux
-  - **Usage**: `nix shell github:fmway/inputs#tools.nectarlink.out -c [...]`
-</details>
-<details>
   <summary><strong>virtualisation.droidloom</strong> - Android applications in native Wayland windows</summary>
 
-  - **Version**: 0.1.0-56
+  - **Version**: 0.1.0-63
   - **Homepage**: https://github.com/denialwm/droidloom
   - **License**: GPL-3.0-or-later
   - **Supported Systems**: x86_64-linux

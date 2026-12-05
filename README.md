@@ -58,7 +58,7 @@ nixpkgs closure into your own flake.
 <details>
   <summary><strong>artcraft.figcraft</strong> - Open-source, native interface design and prototyping tool</summary>
 
-  - **Version**: 0.19.0
+  - **Version**: 0.20.0
   - **Homepage**: https://getartcraft.com/apps/figcraft
   - **License**: MIT, Apache-2.0
   - **Supported Systems**: x86_64-linux, aarch64-linux
@@ -67,7 +67,7 @@ nixpkgs closure into your own flake.
 <details>
   <summary><strong>artcraft.filmcraft</strong> - Open-source, native video editor: edit video, color and sound</summary>
 
-  - **Version**: 0.21.0
+  - **Version**: 0.21.1
   - **Homepage**: https://getartcraft.com/apps/filmcraft
   - **License**: MIT, Apache-2.0
   - **Supported Systems**: x86_64-linux, aarch64-linux
@@ -103,7 +103,7 @@ nixpkgs closure into your own flake.
 <details>
   <summary><strong>artcraft.photocraft</strong> - Open-source, native image editor with familiar, professional tools</summary>
 
-  - **Version**: 0.23.1
+  - **Version**: 0.24.2
   - **Homepage**: https://getartcraft.com/apps/photocraft
   - **License**: MIT, Apache-2.0
   - **Supported Systems**: x86_64-linux, aarch64-linux

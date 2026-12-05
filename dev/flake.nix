@@ -24,7 +24,7 @@
     fix.url = "github:psyclyx/fix";
     fix.flake = false;
     noctalia-shell.url = "github:noctalia-dev/noctalia/a5444b9a2c2bc7c1aed5c59298a268e45de14055";
-    umbriel.url = "github:noctalia-dev/umbriel/dc1406a9de46bedf3b3cdb9d6668b4a4e3201c5c";
+    umbriel.url = "github:noctalia-dev/umbriel/4901bf9e8e9c7ee6cd37c54aaebf22bef7b72bc5";
     evix.url = "github:manic-systems/evix/v3.0.2";
     evix.inputs.nixpkgs.follows = "nixpkgs";
     droidloom.url = "github:denialwm/droidloom";

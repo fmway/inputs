@@ -24,7 +24,7 @@
     fix.url = "github:psyclyx/fix";
     fix.flake = false;
     noctalia-shell.url = "github:noctalia-dev/noctalia/a5444b9a2c2bc7c1aed5c59298a268e45de14055";
-    umbriel.url = "github:noctalia-dev/umbriel/dc1406a9de46bedf3b3cdb9d6668b4a4e3201c5c";
+    umbriel.url = "github:noctalia-dev/umbriel/723cb552d967d75effbb3cee6fc32052b3e752d4";
     evix.url = "github:manic-systems/evix/v3.0.2";
     evix.inputs.nixpkgs.follows = "nixpkgs";
     droidloom.url = "github:denialwm/droidloom";
@@ -49,7 +49,7 @@
     lightcraft.flake = false;
     pdfcraft.url = "github:storytold/pdfcraft/v0.23.2";
     pdfcraft.flake = false;
-    photocraft.url = "github:storytold/photocraft/v0.23.1";
+    photocraft.url = "github:storytold/photocraft/v0.24.1";
     photocraft.flake = false;
     soundcraft.url = "github:storytold/soundcraft/v0.21.0";
     soundcraft.flake = false;

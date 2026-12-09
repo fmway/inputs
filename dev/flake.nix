@@ -3,7 +3,7 @@
 
   inputs = {
     # core inputs
-    nixpkgs.url = "https://channels.nixos.org/nixpkgs-unstable/nixexprs.tar.xz";
+    nixpkgs.url = "https://channels.nixos.org/nixpkgs-unstable/nixexprs.tar.zst";
     flake-compat.url = "github:nixos/flake-compat";
     flake-compat.flake = false;
     fmway-parser.url = "github:fmway/parser";

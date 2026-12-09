@@ -3,7 +3,7 @@
 
   inputs = {
     # core inputs
-    nixpkgs.url = "https://channels.nixos.org/nixpkgs-unstable/nixexprs.tar.xz";
+    nixpkgs.url = "https://channels.nixos.org/nixpkgs-unstable/nixexprs.tar.zst";
     flake-compat.url = "github:nixos/flake-compat";
     flake-compat.flake = false;
     fmway-parser.url = "github:fmway/parser";
@@ -24,7 +24,7 @@
     fix.url = "github:psyclyx/fix";
     fix.flake = false;
     noctalia-shell.url = "github:noctalia-dev/noctalia/a5444b9a2c2bc7c1aed5c59298a268e45de14055";
-    umbriel.url = "github:noctalia-dev/umbriel/b8694bb2dc46dca763aa711a3660d4c1aa211b01";
+    umbriel.url = "github:noctalia-dev/umbriel/01ba1e56835f8f4d6a7f68048a42f5d0dd616676";
     evix.url = "github:manic-systems/evix/v3.1.1";
     evix.inputs.nixpkgs.follows = "nixpkgs";
     droidloom.url = "github:denialwm/droidloom";

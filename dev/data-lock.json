@@ -1,15 +1,15 @@
 {
-  "tag": "data-20261210",
+  "tag": "data-20261211",
   "sha256": {
-    "llm-agents-aarch64-darwin": "sha256-+Idw+DcXRrdlEQoobVRrfVcS5RZLmECb7DWKy3GQEt8=",
-    "llm-agents-aarch64-linux": "sha256-GZR4NhcapDKjwRcwwGe0mlBGK24kclRJk1TFUfltFY8=",
-    "llm-agents-x86_64-linux": "sha256-IUB0z0ajF/+Pkw9Js6QGwWYl0qXGsgMluffsOJxGHSc=",
+    "llm-agents-aarch64-darwin": "sha256-w8+YmjaCu7Dp9P+v72sDkN7LPa40fcRenPt4lY+Ac8Q=",
+    "llm-agents-aarch64-linux": "sha256-8bJ7NuMicCg93x5ErS49IJMOvBX3J5NuEc+sQQqoK5E=",
+    "llm-agents-x86_64-linux": "sha256-6NHGb5KqVYEcNUrI1KOS3gLu7SQmZSJP5YtAt5GIWD8=",
     "selector4nix-aarch64-darwin": "sha256-59RWExLsxuzNm1TXiGGgbhi2g9bWz8rbdh8Ljmu0QsA=",
     "selector4nix-aarch64-linux": "sha256-L/S9mSvrPwRE09Fb160n9BTpQIRp92CDGPzZgbnIdXs=",
     "selector4nix-x86_64-linux": "sha256-/zAA+VExoXF3qq6ot8TKdg1p5xNXMSA1VyE1kHijwFg=",
-    "chaotic-aarch64-darwin": "sha256-9k5LLp9YwZMMTqKAiVTqvtm4CXdGlBJNMDNADRa8KtE=",
-    "chaotic-aarch64-linux": "sha256-9YOwcBe62LcuSn3BHLH6IFJhy64FZcMI0mcpsUsu1+g=",
-    "chaotic-x86_64-linux": "sha256-987Fa5O+gvw4S5AmpTEiNL5WZuGudvzPGOAVDH4bekE=",
+    "chaotic-aarch64-darwin": "sha256-4tihv4IGj5Jzy87/MajpSRVhhS79F/zu6H+DT1UcC38=",
+    "chaotic-aarch64-linux": "sha256-s6SmsxrC8se2L3M2ysxHqJhIvYIKyxpPgIPTo/SuIDQ=",
+    "chaotic-x86_64-linux": "sha256-VvJZioH8A3hEKtyofME7n3ohVKIdh9o2E4k3RAyiWxk=",
     "lanzaboote-aarch64-linux": "sha256-0zAUg82JJVW6kgwrw2PlhWs5BybsibqnZfEMbbMaJak=",
     "lanzaboote-x86_64-linux": "sha256-FjYOCpCOiuS6aPAkitDB4kyp/nUB+eH965/Hanw35s8=",
     "direnv-instant-aarch64-linux": "sha256-01HistRUiHcER9tJ+u4eGOLaBGAU1gEWmLoUQfbHqv8=",
@@ -23,10 +23,10 @@
     "fix-x86_64-linux": "sha256-o7ZYer/KuNMccRo9ojgHNVqHh4x/bAOD4WO9+upaau4=",
     "evix-aarch64-linux": "sha256-XZkLkv2Y7ah0RkbvBcQZjxlLxgkIkFPwKiSbmzuDqXI=",
     "evix-x86_64-linux": "sha256-nIIimII19dhKYfdOtmwyWDmUqJJh4GXYFLPodHS2hR8=",
-    "artcraft-aarch64-linux": "sha256-nObaJdQBDn41EZjOAZlzr9P+EP+g/6DmATduIRIfk9A=",
-    "artcraft-x86_64-linux": "sha256-LgWcOiN4vAxUYGRTWnBnNWLzJnfa3KW9r9ktue6mR0I=",
-    "noctalia-aarch64-linux": "sha256-9Uae01+NDPI0/xYdRXEGAcPhyv3z0hxHnxMsAyUYZDs=",
-    "noctalia-x86_64-linux": "sha256-7g2fTZIdx81UkBjptnIaHtKbx99npU2h0XtK0Y6LZfw=",
-    "virtualisation-x86_64-linux": "sha256-FsuHW2UDCkP4tZpl1yV3CXTpTKlU0Ozj9Nh+UjC10Ss="
+    "artcraft-aarch64-linux": "sha256-PNwQzEhki4J7K3sUdT4S3/vhzmd16zFx0Y9hCtRH/2Q=",
+    "artcraft-x86_64-linux": "sha256-cO6RDhOW6Iz4kljqpFBZeUdz6s+F/sJdiQnwsE5FZNA=",
+    "noctalia-aarch64-linux": "sha256-rEgf5pAXLPDZ3T/ET1LC+9xq9TA94MMGIBWNKhR6pm0=",
+    "noctalia-x86_64-linux": "sha256-b+BWc6ciWR4GEmTPT4OcmNFeKtjiyad9nz6ejqmqlQU=",
+    "virtualisation-x86_64-linux": "sha256-PU4xLRDjiDrtJsTI4x6emfFg7Vt9izxY3UqxEVsVdIE="
   }
 }

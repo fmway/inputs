@@ -85,7 +85,7 @@ nixpkgs closure into your own flake.
 <details>
   <summary><strong>artcraft.lightcraft</strong> - Open-source, native photo library and raw developer that works the way</summary>
 
-  - **Version**: 0.22.0
+  - **Version**: 0.23.0
   - **Homepage**: https://getartcraft.com/apps/lightcraft
   - **License**: MIT, Apache-2.0
   - **Supported Systems**: x86_64-linux, aarch64-linux
@@ -103,7 +103,7 @@ nixpkgs closure into your own flake.
 <details>
   <summary><strong>artcraft.photocraft</strong> - Open-source, native image editor with familiar, professional tools</summary>
 
-  - **Version**: 0.24.4
+  - **Version**: 0.24.6
   - **Homepage**: https://getartcraft.com/apps/photocraft
   - **License**: MIT, Apache-2.0
   - **Supported Systems**: x86_64-linux, aarch64-linux
@@ -130,7 +130,7 @@ nixpkgs closure into your own flake.
 <details>
   <summary><strong>noctalia.umbriel</strong> - A Wayland compositor built on wlroots</summary>
 
-  - **Version**: 1.0.0
+  - **Version**: 1.1.0
   - **Homepage**: https://github.com/noctalia-dev/umbriel
   - **License**: MIT
   - **Supported Systems**: x86_64-linux, aarch64-linux
@@ -139,7 +139,7 @@ nixpkgs closure into your own flake.
 <details>
   <summary><strong>noctalia.xdg-desktop-portal-umbriel</strong> - xdg-desktop-portal backend for the Umbriel compositor</summary>
 
-  - **Version**: 1.0.0
+  - **Version**: 1.1.0
   - **License**: MIT
   - **Supported Systems**: x86_64-linux, aarch64-linux
   - **Usage**: `nix shell github:fmway/inputs#noctalia.xdg-desktop-portal-umbriel.out -c [...]`
@@ -147,7 +147,7 @@ nixpkgs closure into your own flake.
 <details>
   <summary><strong>virtualisation.droidloom</strong> - Android applications in native Wayland windows</summary>
 
-  - **Version**: 0.1.0-63
+  - **Version**: 0.1.0-66
   - **Homepage**: https://github.com/denialwm/droidloom
   - **License**: GPL-3.0-or-later
   - **Supported Systems**: x86_64-linux

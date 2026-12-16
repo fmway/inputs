@@ -58,7 +58,7 @@ nixpkgs closure into your own flake.
 <details>
   <summary><strong>artcraft.figcraft</strong> - Open-source, native interface design and prototyping tool</summary>
 
-  - **Version**: 0.20.0
+  - **Version**: 0.21.0
   - **Homepage**: https://getartcraft.com/apps/figcraft
   - **License**: MIT, Apache-2.0
   - **Supported Systems**: x86_64-linux, aarch64-linux

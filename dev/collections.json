@@ -58,6 +58,7 @@
     "inputName": "cadcraft",
     "repo": "https://github.com/storytold/cadcraft",
     "systems": [ "aarch64-linux", "x86_64-linux" ],
+    "deps": [ "crane", "nixpkgs" ],
     "namespace": "artcraft",
     "build_group": "single",
     "tags": true
@@ -66,6 +67,7 @@
     "inputName": "deckcraft",
     "repo": "https://github.com/storytold/deckcraft",
     "systems": [ "aarch64-linux", "x86_64-linux" ],
+    "deps": [ "crane", "nixpkgs" ],
     "namespace": "artcraft",
     "build_group": "single",
     "tags": true
@@ -74,6 +76,7 @@
     "inputName": "designcraft",
     "repo": "https://github.com/storytold/designcraft",
     "systems": [ "aarch64-linux", "x86_64-linux" ],
+    "deps": [ "crane", "nixpkgs" ],
     "namespace": "artcraft",
     "build_group": "single",
     "tags": true
@@ -82,6 +85,7 @@
     "inputName": "effectcraft",
     "repo": "https://github.com/storytold/effectcraft",
     "systems": [ "aarch64-linux", "x86_64-linux" ],
+    "deps": [ "crane", "nixpkgs" ],
     "namespace": "artcraft",
     "build_group": "single",
     "tags": true
@@ -90,6 +94,7 @@
     "inputName": "figcraft",
     "repo": "https://github.com/storytold/figcraft",
     "systems": [ "aarch64-linux", "x86_64-linux" ],
+    "deps": [ "crane", "nixpkgs" ],
     "namespace": "artcraft",
     "build_group": "single",
     "tags": true
@@ -98,6 +103,7 @@
     "inputName": "filmcraft",
     "repo": "https://github.com/storytold/filmcraft",
     "systems": [ "aarch64-linux", "x86_64-linux" ],
+    "deps": [ "crane", "nixpkgs" ],
     "namespace": "artcraft",
     "build_group": "single",
     "tags": true
@@ -106,6 +112,7 @@
     "inputName": "gridcraft",
     "repo": "https://github.com/storytold/gridcraft",
     "systems": [ "aarch64-linux", "x86_64-linux" ],
+    "deps": [ "crane", "nixpkgs" ],
     "namespace": "artcraft",
     "build_group": "single",
     "tags": true
@@ -114,6 +121,7 @@
     "inputName": "lightcraft",
     "repo": "https://github.com/storytold/lightcraft",
     "systems": [ "x86_64-linux" ],
+    "deps": [ "crane", "nixpkgs" ],
     "namespace": "artcraft",
     "build_group": "single",
     "tags": true
@@ -122,6 +130,7 @@
     "inputName": "pdfcraft",
     "repo": "https://github.com/storytold/pdfcraft",
     "systems": [ "aarch64-linux", "x86_64-linux" ],
+    "deps": [ "crane", "nixpkgs", "rust-overlay" ],
     "namespace": "artcraft",
     "build_group": "single",
     "tags": true
@@ -130,6 +139,7 @@
     "inputName": "photocraft",
     "repo": "https://github.com/storytold/photocraft",
     "systems": [ "aarch64-linux", "x86_64-linux" ],
+    "deps": [ "crane", "nixpkgs" ],
     "namespace": "artcraft",
     "build_group": "single",
     "tags": true
@@ -138,6 +148,7 @@
     "inputName": "soundcraft",
     "repo": "https://github.com/storytold/soundcraft",
     "systems": [ "aarch64-linux", "x86_64-linux" ],
+    "deps": [ "crane", "nixpkgs" ],
     "namespace": "artcraft",
     "build_group": "single",
     "tags": true
@@ -163,6 +174,7 @@
     "aliases": [ "fix" ],
     "repo": "https://github.com/psyclyx/fix",
     "systems": [ "aarch64-linux", "x86_64-linux" ],
+    "deps": [ "nixpkgs" ],
     "build_group": "runtime"
   },
   "noctalia": {
@@ -206,6 +218,7 @@
     "namespace": "virtualisation",
     "repo": "https://github.com/denialwm/droidloom",
     "systems": [ "x86_64-linux" ],
+    "deps": [ "crane", "nixpkgs" ],
     "build": [ "droidloom" ],
     "build_group": "single"
   }

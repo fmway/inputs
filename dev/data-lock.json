@@ -1,15 +1,15 @@
 {
-  "tag": "data-20261218T011003Z-50190657894",
+  "tag": "data-20261218T092023Z-50262158860",
   "sha256": {
-    "llm-agents-aarch64-darwin": "sha256-9eCLX4B/c/YoDLDGLcDC4nZYTZ+ei9xAW+P1JrBcZZ8=",
-    "llm-agents-aarch64-linux": "sha256-Sq4Oraz1euwdnqpuMZEsNJlhSGj+7G1uMQyaNPcNPZQ=",
-    "llm-agents-x86_64-linux": "sha256-KzuGpGKG9q1ZeZm7wRSDALgvtm8zUU9AZJpFyUa/aUI=",
+    "llm-agents-aarch64-darwin": "sha256-qq+6S9VWHUloGytf6+S9dpOYvsqMZ6kEgG5GzSItCOI=",
+    "llm-agents-aarch64-linux": "sha256-HxOyIfDdmuawSEw4ki3YSNuigQ9ih1Tzp91jqmlq2Rw=",
+    "llm-agents-x86_64-linux": "sha256-9XscQ/0tl9fbJ+cMhETs9nkpGZ/gZks3KCjH2QvSocE=",
     "selector4nix-aarch64-darwin": "sha256-tlZIGybYJ7emADfWDjr+wXy4jVh4LcEPjC0GP+no1m0=",
     "selector4nix-aarch64-linux": "sha256-FBOEov+Rf15TbiWRIEfpgF6ZmtP3hrpHaaB6TAZ5JbQ=",
     "selector4nix-x86_64-linux": "sha256-ueUJNK1DoP5LnkQpK867U9PYgU+/YhZCRRFz4LW/MG4=",
-    "chaotic-aarch64-darwin": "sha256-7I7hbx1MR86z7eevvYqxCDhkZ6pUfMTxtHFAhstTB7M=",
-    "chaotic-aarch64-linux": "sha256-vYKHL++pM+pwuAaPgTukiq6d8GiO1h4qud5CELEsuRI=",
-    "chaotic-x86_64-linux": "sha256-eQ7cScc/wy98iCil+hotrJjuszw9ZqCo/LSQypeA1Z0=",
+    "chaotic-aarch64-darwin": "sha256-U/fh3+cwIXSra2/WBy0RlRh5gfCeiDVKtOvTD3RjujE=",
+    "chaotic-aarch64-linux": "sha256-6S0S2h7uL4Gte2dsQ9a3Aozs1uTXdsyNrmVjHhHarOU=",
+    "chaotic-x86_64-linux": "sha256-CBNnI1jjXfWdEgn1yIgyUctEkpX6jLd7R+hSXWjRIwk=",
     "lanzaboote-aarch64-linux": "sha256-0zAUg82JJVW6kgwrw2PlhWs5BybsibqnZfEMbbMaJak=",
     "lanzaboote-x86_64-linux": "sha256-FjYOCpCOiuS6aPAkitDB4kyp/nUB+eH965/Hanw35s8=",
     "direnv-instant-aarch64-linux": "sha256-01HistRUiHcER9tJ+u4eGOLaBGAU1gEWmLoUQfbHqv8=",
@@ -25,8 +25,8 @@
     "evix-x86_64-linux": "sha256-lG25HsLHbHd+vQeHRnIBGUCVFB43M7vz5ihViSLZHfM=",
     "artcraft-aarch64-linux": "sha256-rIrqMFZb0rFtRfhLhZxvlZM82fzJfTi9QoM2+th5v/M=",
     "artcraft-x86_64-linux": "sha256-lf0/pb36DMhW9zZ88rsidLvpCt77UYN3LtI1k5fN6aQ=",
-    "noctalia-aarch64-linux": "sha256-A2e4ivEchqZN1gMRiCCs+aJ0C5DXPDykLwS7o+ggdao=",
-    "noctalia-x86_64-linux": "sha256-mT6eL/PBNSB9fiuaIbbM54DDjERICl2QmsJQvV2cEuM=",
+    "noctalia-aarch64-linux": "sha256-A1M+GRFVBcpepktnL3rG/DaiTFnmTKQ0tsVQ9uv5xao=",
+    "noctalia-x86_64-linux": "sha256-TSPvEQxHMJ8FFwdz3Uv+h6GaGMmBI/JoiZmVxmtN750=",
     "virtualisation-x86_64-linux": "sha256-oXxobRynqdzO1knpIrz0qFCxuRrESBT7PZT5fJIuQlM="
   }
 }

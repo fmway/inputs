@@ -40,7 +40,7 @@ nixpkgs closure into your own flake.
 <details>
   <summary><strong>artcraft.designcraft</strong> - Open-source, native page layout and publishing that works the way InDesign users expect</summary>
 
-  - **Version**: 0.22.0
+  - **Version**: 0.23.0
   - **Homepage**: https://getartcraft.com/apps/designcraft
   - **License**: MIT, Apache-2.0
   - **Supported Systems**: x86_64-linux, aarch64-linux

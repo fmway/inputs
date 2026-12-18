@@ -147,7 +147,7 @@ nixpkgs closure into your own flake.
 <details>
   <summary><strong>virtualisation.droidloom</strong> - Android applications in native Wayland windows</summary>
 
-  - **Version**: 0.1.0-66
+  - **Version**: 0.1.0-67
   - **Homepage**: https://github.com/denialwm/droidloom
   - **License**: GPL-3.0-or-later
   - **Supported Systems**: x86_64-linux
@@ -198,13 +198,13 @@ available under `.orig`.
 
 ### Where the data comes from
 
-Each input's refined package data is published to a GitHub **release** tagged
-`data-YYYYMMDD` (one `<input>-<system>.min.json` asset per system, overwritten
-in place when the daily pipeline re-runs). The flake declares no inputs and
-fetches lazily: evaluating `packages.x86_64-linux` downloads only the
-`x86_64-linux` asset — an `aarch64-linux` eval never pulls `x86_64-linux`
-data. `dev/data-lock.json` pins the current release tag and the SRI hash of
-every asset.
+Each input's refined package data is published to a GitHub **release** with an
+immutable `data-<UTC timestamp>-<run id>` tag (one `<input>-<system>.min.json`
+asset per system). The flake declares no inputs and fetches lazily: evaluating
+`packages.x86_64-linux` downloads only the `x86_64-linux` asset — an
+`aarch64-linux` eval never pulls `x86_64-linux` data. `dev/data-lock.json` pins
+the release tag and the SRI hash of every asset, so older commits still resolve
+their exact data.
 
 ## Adding an input
 

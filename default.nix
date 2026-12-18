@@ -162,11 +162,11 @@ let
 
   optKey = cond: name: if cond then name else null;
 
-  # Refined data lives on the GitHub *release* (tag `data-yyyymmdd`, published
-  # by dev/scripts/publish.sh), not in the repo — so this flake is input-less
-  # and system-lazy: only the *.min.json for the system you read is fetched.
-  # dev/data-lock.json pins the current release tag and the SRI hash of every
-  # asset (local hash computed before upload, so it always matches).
+  # Refined data lives on a GitHub *release* (immutable `data-<UTC timestamp>-<run id>`
+  # tag, published by dev/scripts/publish.sh), not in the repo — so this flake
+  # is input-less and system-lazy: only the *.min.json for the system you read
+  # is fetched. dev/data-lock.json pins the current release tag and the SRI hash
+  # of every asset (local hash computed before upload, so it always matches).
   release = builtins.fromJSON (builtins.readFile ./dev/data-lock.json);
 
   fetchData =

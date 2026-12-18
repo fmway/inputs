@@ -1,12 +1,12 @@
 #!/bin/env bash
-# Publish data/: minify the refined trees, upload them to the GitHub release
-# tagged `data-yyyymmdd`, and refresh dev/data-lock.json with the tag plus the
-# SRI hash of each <input>-<system>.min.json (computed locally before upload,
-# so the hash the main flake pins always matches the remote asset).
+# Publish data/: minify the refined trees, upload them to a new immutable
+# GitHub release tagged `data-<UTC timestamp>-<run id>`, and refresh
+# dev/data-lock.json with the tag plus the SRI hash of each
+# <input>-<system>.min.json (computed locally before upload, so the hash the
+# main flake pins always matches the remote asset).
 #
-# The daily release is overwritten in place (delete + recreate) because the
-# pipeline can run several times a day; the tag name and asset URLs stay stable
-# within a day, only their content moves forward.
+# Each publish creates a unique release so older commits can still resolve the
+# exact data they were locked to. Old `data-*` releases can be pruned separately.
 #
 # Run after `nix run ./dev#refresh`; needs cwd = repo root and a `gh` session.
 # Exits non-zero when any collected system has no refined data (e.g. refresh
@@ -29,7 +29,7 @@ PREV_COMMIT="$(git log -1 --pretty=%B)"
 RELEASE_NOTE="${RELEASE_NOTE:-"automated data release for fmway/inputs"}"
 
 collection_dir="$PWD/dev/collections.json"
-tag="data-$(date -u +%Y%m%d)"
+tag="${RELEASE_TAG:-data-$(date -u +%Y%m%dT%H%M%SZ)${GITHUB_RUN_ID:+-$GITHUB_RUN_ID}}"
 repo="${GITHUB_REPOSITORY:-$(
   gh repo view --json nameWithOwner -q .nameWithOwner
 )}"
@@ -92,7 +92,4 @@ else
   git push
 fi
 
-# Recreate the release so re-runs within one day overwrite it in place.
-gh release delete "$tag" --yes --cleanup-tag 2>/dev/null || true
-gh api -X DELETE "repos/$repo/git/refs/tags/$tag" 2>/dev/null || true
 gh release create "$tag" "$stag"/* --title "$tag" --notes "$RELEASE_NOTE" >/dev/null

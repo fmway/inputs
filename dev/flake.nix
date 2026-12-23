@@ -29,6 +29,10 @@
     evix.inputs.nixpkgs.follows = "nixpkgs";
     droidloom.url = "github:denialwm/droidloom";
     droidloom.flake = false;
+    bootvine.url = "git+https://codeberg.org/wvhulle/bootvine";
+    bootvine.inputs.nixpkgs.follows = "nixpkgs";
+    bootvine.inputs.crane.follows = "crane";
+    bootvine.inputs.rust-overlay.follows = "rust-overlay";
 
     # artcraft
     cadcraft.url = "github:storytold/cadcraft/v0.22.1";

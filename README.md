@@ -15,6 +15,7 @@ nixpkgs closure into your own flake.
 - [numtide/iets](https://github.com/numtide/iets) (alias: iets)
 - [numtide/llm-agents.nix](https://github.com/numtide/llm-agents.nix) (alias: llm-agents)
 - [psyclyx/fix](https://github.com/psyclyx/fix) (alias: fix)
+- [wvhulle/bootvine](https://codeberg.org/wvhulle/bootvine) (alias: bootvine)
 <!--{% end %}-->
 
 <!--{% markdowns.custom-namespace-section %}-->

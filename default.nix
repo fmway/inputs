@@ -1,5 +1,14 @@
 let
   extraOutput = {
+    "wvhulle/bootvine" = flake: rec {
+      nixosModules.bootvine =
+        { lib, pkgs, ... }:
+        {
+          imports = [ "${flake}/nix/nixos-module.nix" ];
+          services.bootvine.package = lib.mkDefault flake.packages.${pkgs.stdenv.hostPlatform.system}.bootvine;
+        };
+      nixosModules.default = nixosModules.bootvine;
+    };
     "virtualisation" = flake: rec {
       nixosModules.droidloom = import ./modules/droidloom flake;
       nixosModules.default.imports = [

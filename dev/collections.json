@@ -221,5 +221,13 @@
     "deps": [ "crane", "nixpkgs" ],
     "build": [ "droidloom" ],
     "build_group": "single"
+  },
+  "wvhulle/bootvine": {
+    "inputName": "bootvine",
+    "aliases": ["bootvine"],
+    "repo": "https://codeberg.org/wvhulle/bootvine",
+    "systems": [ "x86_64-linux" ],
+    "deps": [ "crane", "nixpkgs", "rust-overlay" ],
+    "build": true
   }
 }

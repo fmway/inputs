@@ -32,7 +32,7 @@ nixpkgs closure into your own flake.
 <details>
   <summary><strong>artcraft.deckcraft</strong> - Open-source, native presentation app that works the way PowerPoint users</summary>
 
-  - **Version**: 0.20.0
+  - **Version**: 0.21.0
   - **Homepage**: https://getartcraft.com/apps/deckcraft
   - **License**: MIT, Apache-2.0
   - **Supported Systems**: x86_64-linux, aarch64-linux
@@ -86,7 +86,7 @@ nixpkgs closure into your own flake.
 <details>
   <summary><strong>artcraft.lightcraft</strong> - Open-source, native photo library and raw developer that works the way</summary>
 
-  - **Version**: 0.23.0
+  - **Version**: 0.24.0
   - **Homepage**: https://getartcraft.com/apps/lightcraft
   - **License**: MIT, Apache-2.0
   - **Supported Systems**: x86_64-linux, aarch64-linux
@@ -104,7 +104,7 @@ nixpkgs closure into your own flake.
 <details>
   <summary><strong>artcraft.photocraft</strong> - Open-source, native image editor with familiar, professional tools</summary>
 
-  - **Version**: 0.24.6
+  - **Version**: 0.25.0
   - **Homepage**: https://getartcraft.com/apps/photocraft
   - **License**: MIT, Apache-2.0
   - **Supported Systems**: x86_64-linux, aarch64-linux
@@ -148,7 +148,7 @@ nixpkgs closure into your own flake.
 <details>
   <summary><strong>virtualisation.droidloom</strong> - Android applications in native Wayland windows</summary>
 
-  - **Version**: 0.1.0-69
+  - **Version**: 0.1.0-74
   - **Homepage**: https://github.com/denialwm/droidloom
   - **License**: GPL-3.0-or-later
   - **Supported Systems**: x86_64-linux

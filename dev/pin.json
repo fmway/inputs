@@ -1,7 +1,7 @@
 {
   "doona-package": {
     "url": "https://raw.githubusercontent.com/Zakkaus/doona/refs/heads/main/install/nix/package.nix",
-    "hash": "sha256-s3AE30kkgCiWX0z3RirZ96VExwZJA9Onl69s3PpMXqk=",
+    "hash": "sha256-ORJu+G+lDrXWA93A1sM01CdlOhrJzHWq8KZ0ikhch1s=",
     "type": "file"
   }
 }

@@ -16,11 +16,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798572498,
-        "narHash": "sha256-iwhK/AsMhuIp1ZwNscGFWxqy1CrIjLYArxoiTntZ2Oc=",
+        "lastModified": 1798573218,
+        "narHash": "sha256-k+ibSdi/QBAMfW49PYgpCqeMn+PZcGx3QoploLyMP4s=",
         "ref": "refs/heads/main",
-        "rev": "9478f1d8cacd2559ee7ce996f9a8a66780d06d50",
-        "revCount": 320,
+        "rev": "92b5b0f75a2d234875bf840ec692380f2af5da73",
+        "revCount": 321,
         "type": "git",
         "url": "https://codeberg.org/wvhulle/bootvine"
       },
@@ -82,11 +82,11 @@
         "nixpkgs": "nixpkgs"
       },
       "locked": {
-        "lastModified": 1798793912,
-        "narHash": "sha256-pt1ysCWKgdp18nJCq3G1xoXVj98Uh89GCnPNPJIjM78=",
+        "lastModified": 1798821284,
+        "narHash": "sha256-qFX8UFxtUM64a6O6bYA4msmzOI6K9e1N5Cd9pGKHMhg=",
         "owner": "chaotic-cx",
         "repo": "nyx",
-        "rev": "ae732f397ca8964fa999577f79c9522e4c95ab12",
+        "rev": "c0830b6a1acd4197378957ddfab67833f0507eef",
         "type": "github"
       },
       "original": {
@@ -251,11 +251,11 @@
     "droidloom": {
       "flake": false,
       "locked": {
-        "lastModified": 1798574220,
-        "narHash": "sha256-gvzAvc4GDZiabjfRD2xQ3KmAQVQtIeegLIK33bSKXqM=",
+        "lastModified": 1798820962,
+        "narHash": "sha256-RKa2Ia0AZkDpQsi1mG/ZwT6hMYQYSD1A4Gzv59ZvdpQ=",
         "owner": "denialwm",
         "repo": "droidloom",
-        "rev": "a19998fe4f10083b4db4fd4feaf97a17943e5058",
+        "rev": "9ab5e101cf4d8fcadbf73e97d4befc02ebcc19f3",
         "type": "github"
       },
       "original": {
@@ -583,11 +583,11 @@
         "nixpkgs": "nixpkgs_4"
       },
       "locked": {
-        "lastModified": 1798705254,
-        "narHash": "sha256-FMlnKHJraEHzu9hnuUD0qBBT+xU7g0/bPi/FCT/4Yjk=",
+        "lastModified": 1798803016,
+        "narHash": "sha256-4IfzE64rPM2j3QbYBUE8qubRlE3QeAujQ7ub9fOmHc4=",
         "owner": "numtide",
         "repo": "iets",
-        "rev": "d694b8524636cd7097a81709541d2d13e635d905",
+        "rev": "284b28d8919773ac3ec0fe2f87f7a7c4f3ce955f",
         "type": "github"
       },
       "original": {
@@ -674,11 +674,11 @@
         "systems": "systems"
       },
       "locked": {
-        "lastModified": 1798776771,
-        "narHash": "sha256-e4+iEKRHdc422ZxXpDYOyH3MiCwhgU0jB6FvkTGEX1o=",
+        "lastModified": 1798866774,
+        "narHash": "sha256-j31GPWl4Tyz9WfWDKSb5J6Tr+FOHHXODh46CWZZ0WEM=",
         "owner": "numtide",
         "repo": "llm-agents.nix",
-        "rev": "0ba35a7cc90bde0fface5ade51b481387d23dcc6",
+        "rev": "04dafa689d251a4fcd2abc9d1d34b6cc4d30d351",
         "type": "github"
       },
       "original": {
@@ -1102,17 +1102,17 @@
         "xdg-desktop-portal-umbriel": "xdg-desktop-portal-umbriel"
       },
       "locked": {
-        "lastModified": 1798736571,
-        "narHash": "sha256-CmEHgIuIhv8qxyovsHwpTJLAPTxonWqnaisK0VWPUEY=",
+        "lastModified": 1798840667,
+        "narHash": "sha256-S4yzAM8cq0ujMRcgaa5FKqikzUlMVrl1zSxyPr+/GJ0=",
         "owner": "noctalia-dev",
         "repo": "umbriel",
-        "rev": "89aa49b28e6d9b8744a72d83717bf0ae1634a117",
+        "rev": "cae3d86834c1d8e9be6a86a54b6d123c75013375",
         "type": "github"
       },
       "original": {
         "owner": "noctalia-dev",
         "repo": "umbriel",
-        "rev": "89aa49b28e6d9b8744a72d83717bf0ae1634a117",
+        "rev": "cae3d86834c1d8e9be6a86a54b6d123c75013375",
         "type": "github"
       }
     },
@@ -1141,11 +1141,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798734370,
-        "narHash": "sha256-tlBl8+Q4HYsdFsjsSWkxnbiO93bcSxCBTj6sebBqcs8=",
+        "lastModified": 1798840262,
+        "narHash": "sha256-POUo/l22uUYM36kCeq3dZKFmn1flifnzOJXFbvKRM0o=",
         "owner": "noctalia-dev",
         "repo": "xdg-desktop-portal-umbriel",
-        "rev": "623b755610078a91aa2a42aeb190079164a393f0",
+        "rev": "5b7b7b25412405e69c6c29b83d18a128745c8cc7",
         "type": "github"
       },
       "original": {

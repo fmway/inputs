@@ -35,6 +35,8 @@
     bootvine.inputs.rust-overlay.follows = "rust-overlay";
     yami.url = "github:Trendorin/yami/9d7bef5551944d76d7d4abdd89cd288f4a76c0f3";
     yami.inputs.nixpkgs.follows = "nixpkgs";
+    winc.url = "github:deeix-ai/winc/v0.4.408";
+    winc.flake = false;
 
     # artcraft
     cadcraft.url = "github:storytold/cadcraft/v0.22.1";
@@ -119,6 +121,18 @@
           removeAttrs patchedInput.${inputName}.packages.${system} [ "default" ];
 
         virtualisation.droidloom = callPackageFor' ./builder/droidloom.nix;
+
+        editors.winc = system: { inputName, ... }: let
+          # follow upstream's pinned toolchain (channel + profile)
+          toolchain = (fromTOML (builtins.readFile "${inputs.winc}/rust-toolchain.toml")).toolchain;
+        in callPackageFor' ./builder/winc.nix system {
+          inherit inputName;
+          craneLib = (craneLibFor system).overrideToolchain
+            (p: (rust-overlay.lib.mkRustBin {} p).fromRustupToolchain {
+              inherit (toolchain) channel;
+              profile = toolchain.profile or "minimal";
+            });
+        };
 
         artcraft = {
           __functor = _: callPackageFor' ./builder/artcraft.nix;

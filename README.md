@@ -121,6 +121,15 @@ nixpkgs closure into your own flake.
   - **Usage**: `nix shell github:fmway/inputs#artcraft.soundcraft.out -c [...]`
 </details>
 <details>
+  <summary><strong>editors.winc</strong> - A lighter, faster desktop code editor</summary>
+
+  - **Version**: 0.4.408
+  - **Homepage**: https://winc.si
+  - **License**: GPL-3.0-or-later
+  - **Supported Systems**: x86_64-linux, aarch64-linux
+  - **Usage**: `nix shell github:fmway/inputs#editors.winc.out -c [...]`
+</details>
+<details>
   <summary><strong>noctalia.shell</strong> - A sleek, customizable desktop shell crafted for Wayland</summary>
 
   - **Version**: 5.6.0

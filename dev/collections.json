@@ -241,5 +241,14 @@
     "systems": [ "aarch64-linux", "x86_64-linux" ],
     "build_group": "single",
     "deps": [ "nixpkgs" ]
+  },
+  "winc": {
+    "inputName": "winc",
+    "tags": true,
+    "repo": "https://github.com/deeix-ai/winc",
+    "namespace": "editors",
+    "systems": [ "aarch64-linux", "x86_64-linux" ],
+    "build_group": "rust",
+    "deps": [ "nixpkgs", "crane", "rust-overlay" ]
   }
 }

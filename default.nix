@@ -1,5 +1,9 @@
 let
   extraOutput = {
+    "Trendorin/yami" = flake: {
+      nixosModules.default = import "${flake}/nix/nixos-module.nix" flake;
+      homeManagerModules.default = import "${flake}/nix/hm-module.nix" flake;
+    };
     "wvhulle/bootvine" = flake: rec {
       nixosModules.bootvine =
         { lib, pkgs, ... }:
@@ -201,7 +205,7 @@ let
     r = if isNamespace then {
       inherit packages;
     } else {
-      inherit (flake) outputs;
+      inherit (flake) outputs inputs;
       inherit packages sourceInfo;
       inherit (sourceInfo) outPath lastModified lastModifiedDate narHash rev shortRev;
     };

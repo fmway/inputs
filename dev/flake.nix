@@ -24,7 +24,7 @@
     fix.url = "github:psyclyx/fix";
     fix.flake = false;
     noctalia-shell.url = "github:noctalia-dev/noctalia/a5444b9a2c2bc7c1aed5c59298a268e45de14055";
-    umbriel.url = "github:noctalia-dev/umbriel/71e0de9be2e27ff4e9d23d84d05cf1f8eb5f8a65";
+    umbriel.url = "github:noctalia-dev/umbriel/89aa49b28e6d9b8744a72d83717bf0ae1634a117";
     evix.url = "github:manic-systems/evix/v3.1.1";
     evix.inputs.nixpkgs.follows = "nixpkgs";
     droidloom.url = "github:denialwm/droidloom";
@@ -33,6 +33,8 @@
     bootvine.inputs.nixpkgs.follows = "nixpkgs";
     bootvine.inputs.crane.follows = "crane";
     bootvine.inputs.rust-overlay.follows = "rust-overlay";
+    yami.url = "github:Trendorin/yami/9d7bef5551944d76d7d4abdd89cd288f4a76c0f3";
+    yami.inputs.nixpkgs.follows = "nixpkgs";
 
     # artcraft
     cadcraft.url = "github:storytold/cadcraft/v0.22.1";

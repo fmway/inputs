@@ -229,5 +229,17 @@
     "systems": [ "x86_64-linux" ],
     "deps": [ "crane", "nixpkgs", "rust-overlay" ],
     "build": true
+  },
+  "Trendorin/yami": {
+    "inputName": "yami",
+    "trigger_workflow": {
+      "id": "check.yml",
+      "branch": "main"
+    },
+    "aliases": ["yami"],
+    "repo": "https://github.com/Trendorin/yami",
+    "systems": [ "aarch64-linux", "x86_64-linux" ],
+    "build_group": "single",
+    "deps": [ "nixpkgs" ]
   }
 }

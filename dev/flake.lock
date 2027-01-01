@@ -82,11 +82,11 @@
         "nixpkgs": "nixpkgs"
       },
       "locked": {
-        "lastModified": 1798708142,
-        "narHash": "sha256-bco3lNGUK1QXTMKp25WgQCyylW1N0PPC7MzSyyvlUTw=",
+        "lastModified": 1798756641,
+        "narHash": "sha256-YLZ1B+lVVa4mP3L0CaTmtqDH8fBswdanBe5KzMQR1Ow=",
         "owner": "chaotic-cx",
         "repo": "nyx",
-        "rev": "b62014cdb04e69d98f687e775753ca0673d0f73a",
+        "rev": "b520bb58509251638b7da2be824d281e36e9091a",
         "type": "github"
       },
       "original": {
@@ -674,11 +674,11 @@
         "systems": "systems"
       },
       "locked": {
-        "lastModified": 1798711159,
-        "narHash": "sha256-mhHMkjFY5zemqBQaomMkEaT4Gg1xAOop4/ZLpFvKas0=",
+        "lastModified": 1798762010,
+        "narHash": "sha256-OQMgEUNJKPKnT+mIf0b8TitoZWgS8ltZ1/70o5jRW+c=",
         "owner": "numtide",
         "repo": "llm-agents.nix",
-        "rev": "8d72f8317b87ba0ff335197333dd39fd0b31ab38",
+        "rev": "234617d48f0f1a19146fff5b8a5e9381b1c6839d",
         "type": "github"
       },
       "original": {
@@ -956,7 +956,8 @@
         "rust-overlay": "rust-overlay_3",
         "selector4nix": "selector4nix",
         "soundcraft": "soundcraft",
-        "umbriel": "umbriel"
+        "umbriel": "umbriel",
+        "yami": "yami"
       }
     },
     "rust-overlay": {
@@ -1028,11 +1029,11 @@
         "nixpkgs": "nixpkgs_9"
       },
       "locked": {
-        "lastModified": 1798419857,
-        "narHash": "sha256-9eEaIFQqUy/2XYVyIQjfiFu38C3Jso/seMAtUkMabNA=",
+        "lastModified": 1798727857,
+        "narHash": "sha256-xQXzUoS/e9DJ9jCGI6bWIGGq/xlT2EBliNXqUFkXCz4=",
         "owner": "StarryReverie",
         "repo": "selector4nix",
-        "rev": "98b5ac69a14118624d8b07404cc2709f616c349c",
+        "rev": "34a10498cb5008c7efb79be723a8bb2a3042b36b",
         "type": "github"
       },
       "original": {
@@ -1100,17 +1101,17 @@
         "xdg-desktop-portal-umbriel": "xdg-desktop-portal-umbriel"
       },
       "locked": {
-        "lastModified": 1798681805,
-        "narHash": "sha256-/X4QJXWVyYDxWPuRsjGcxuV35lzZEVmjxbJ2R8NvN3g=",
+        "lastModified": 1798736571,
+        "narHash": "sha256-CmEHgIuIhv8qxyovsHwpTJLAPTxonWqnaisK0VWPUEY=",
         "owner": "noctalia-dev",
         "repo": "umbriel",
-        "rev": "71e0de9be2e27ff4e9d23d84d05cf1f8eb5f8a65",
+        "rev": "89aa49b28e6d9b8744a72d83717bf0ae1634a117",
         "type": "github"
       },
       "original": {
         "owner": "noctalia-dev",
         "repo": "umbriel",
-        "rev": "71e0de9be2e27ff4e9d23d84d05cf1f8eb5f8a65",
+        "rev": "89aa49b28e6d9b8744a72d83717bf0ae1634a117",
         "type": "github"
       }
     },
@@ -1122,16 +1123,127 @@
         ]
       },
       "locked": {
-        "lastModified": 1798547955,
-        "narHash": "sha256-0xVgjP5OJ6mE8CM1t/zbGckuYBmR0y05r4EnKx+dhvg=",
+        "lastModified": 1798734370,
+        "narHash": "sha256-tlBl8+Q4HYsdFsjsSWkxnbiO93bcSxCBTj6sebBqcs8=",
         "owner": "noctalia-dev",
         "repo": "xdg-desktop-portal-umbriel",
-        "rev": "f34260097559cbb477a18fcb10a2b787471a9c8b",
+        "rev": "623b755610078a91aa2a42aeb190079164a393f0",
         "type": "github"
       },
       "original": {
         "owner": "noctalia-dev",
         "repo": "xdg-desktop-portal-umbriel",
+        "type": "github"
+      }
+    },
+    "yami": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ],
+        "yami-files": "yami-files",
+        "yami-greet": "yami-greet",
+        "yami-play": "yami-play",
+        "yami-shot": "yami-shot",
+        "yami-view": "yami-view"
+      },
+      "locked": {
+        "lastModified": 1798585436,
+        "narHash": "sha256-L7NCEkUU0oEALzjn26aDzcLL8LAp4994djfSWVoFBDw=",
+        "owner": "Trendorin",
+        "repo": "yami",
+        "rev": "9d7bef5551944d76d7d4abdd89cd288f4a76c0f3",
+        "type": "github"
+      },
+      "original": {
+        "owner": "Trendorin",
+        "repo": "yami",
+        "rev": "9d7bef5551944d76d7d4abdd89cd288f4a76c0f3",
+        "type": "github"
+      }
+    },
+    "yami-files": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1798583848,
+        "narHash": "sha256-NGR0SMXjXyrjV0FFg5qZSJmnx3svpTk4fGCDZytBLcE=",
+        "owner": "Trendorin",
+        "repo": "yami-files",
+        "rev": "480ffcefcbae3be713266a731a6f7535191e6686",
+        "type": "github"
+      },
+      "original": {
+        "owner": "Trendorin",
+        "ref": "v4.0.1",
+        "repo": "yami-files",
+        "type": "github"
+      }
+    },
+    "yami-greet": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1798583857,
+        "narHash": "sha256-XywPTCyy+vHzHoD1aEtahRmX2qq8LFZo8ij0Wx5quaU=",
+        "owner": "Trendorin",
+        "repo": "yami-greet",
+        "rev": "ae9bd934d7305334214f0be77ec764f95e2b7215",
+        "type": "github"
+      },
+      "original": {
+        "owner": "Trendorin",
+        "ref": "v4.0.1",
+        "repo": "yami-greet",
+        "type": "github"
+      }
+    },
+    "yami-play": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1798583852,
+        "narHash": "sha256-w+1ZJWX73BvqGyuLJbtFoN3yt4w1o7WKyNxT2UwYhpk=",
+        "owner": "Trendorin",
+        "repo": "yami-play",
+        "rev": "285fb22e7a45f8d4d100df134b1858c2bebc3e1b",
+        "type": "github"
+      },
+      "original": {
+        "owner": "Trendorin",
+        "ref": "v4.0.1",
+        "repo": "yami-play",
+        "type": "github"
+      }
+    },
+    "yami-shot": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1798583855,
+        "narHash": "sha256-NAzY8Eko4nukv+aiM2GPWkGrMK7YUuVkKQ5AcpuefwI=",
+        "owner": "Trendorin",
+        "repo": "yami-shot",
+        "rev": "61c933f3d8852d6a26cd8abda82b35c42a526698",
+        "type": "github"
+      },
+      "original": {
+        "owner": "Trendorin",
+        "ref": "v4.0.1",
+        "repo": "yami-shot",
+        "type": "github"
+      }
+    },
+    "yami-view": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1798583850,
+        "narHash": "sha256-35YTtH9m7VmtxEk6bRxkiBcaQT+RZFnsGHkX1PbctYw=",
+        "owner": "Trendorin",
+        "repo": "yami-view",
+        "rev": "d0b904d85dc521d57369c1a1faab9b34e16b762a",
+        "type": "github"
+      },
+      "original": {
+        "owner": "Trendorin",
+        "ref": "v4.0.1",
+        "repo": "yami-view",
         "type": "github"
       }
     }

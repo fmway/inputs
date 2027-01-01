@@ -8,6 +8,7 @@ nixpkgs closure into your own flake.
 ### Current flakes
 - [Mic92/direnv-instant](https://github.com/Mic92/direnv-instant) (alias: direnv-instant)
 - [StarryReverie/selector4nix](https://github.com/StarryReverie/selector4nix) (alias: selector4nix)
+- [Trendorin/yami](https://github.com/Trendorin/yami) (alias: yami)
 - [chaotic-cx/nyx](https://github.com/chaotic-cx/nyx) (alias: chaotic)
 - [daeuniverse](https://github.com/daeuniverse/flake.nix)
 - [manic-systems/evix](https://github.com/manic-systems/evix) (alias: evix)
